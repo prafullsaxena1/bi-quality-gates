@@ -1,0 +1,125 @@
+{
+  "date": "2026-12-18",
+  "control_total": 141823.63,
+  "feeds": {
+    "clean": {
+      "verdict": "PASS",
+      "gates": [
+        {
+          "name": "row_count",
+          "status": "PASS",
+          "detail": "120 rows (minimum 120)",
+          "count": 0,
+          "sample": []
+        },
+        {
+          "name": "required_fields",
+          "status": "PASS",
+          "detail": "0 blank required cells in date,region,revenue,units",
+          "count": 0,
+          "sample": []
+        },
+        {
+          "name": "duplicate_keys",
+          "status": "PASS",
+          "detail": "0 duplicate keys on date,region",
+          "count": 0,
+          "sample": []
+        },
+        {
+          "name": "numeric_fields",
+          "status": "PASS",
+          "detail": "0 non-numeric values in revenue,units",
+          "count": 0,
+          "sample": []
+        },
+        {
+          "name": "no_negative_values",
+          "status": "PASS",
+          "detail": "0 negative values in revenue,units",
+          "count": 0,
+          "sample": []
+        },
+        {
+          "name": "date_continuity",
+          "status": "PASS",
+          "detail": "0 missing days between 2026-11-19 and 2026-12-18",
+          "count": 0,
+          "sample": []
+        },
+        {
+          "name": "control_total",
+          "status": "PASS",
+          "detail": "sum(revenue)=141823.63 vs control 141823.63 (gap 0.00, tolerance 0.5%)",
+          "count": 0,
+          "sample": []
+        }
+      ]
+    },
+    "dirty": {
+      "verdict": "FAIL",
+      "gates": [
+        {
+          "name": "row_count",
+          "status": "FAIL",
+          "detail": "117 rows (minimum 120)",
+          "count": 3,
+          "sample": []
+        },
+        {
+          "name": "required_fields",
+          "status": "FAIL",
+          "detail": "1 blank required cells in date,region,revenue,units",
+          "count": 1,
+          "sample": [
+            "row 32 column region"
+          ]
+        },
+        {
+          "name": "duplicate_keys",
+          "status": "FAIL",
+          "detail": "1 duplicate keys on date,region",
+          "count": 1,
+          "sample": [
+            "rows 7 and 118 key 2026-11-20/South"
+          ]
+        },
+        {
+          "name": "numeric_fields",
+          "status": "FAIL",
+          "detail": "1 non-numeric values in revenue,units",
+          "count": 1,
+          "sample": [
+            "row 12 revenue='n/a'"
+          ]
+        },
+        {
+          "name": "no_negative_values",
+          "status": "FAIL",
+          "detail": "1 negative values in revenue,units",
+          "count": 1,
+          "sample": [
+            "row 22 units=-15"
+          ]
+        },
+        {
+          "name": "date_continuity",
+          "status": "FAIL",
+          "detail": "1 missing days between 2026-11-19 and 2026-12-18",
+          "count": 1,
+          "sample": [
+            "2026-12-04"
+          ]
+        },
+        {
+          "name": "control_total",
+          "status": "FAIL",
+          "detail": "sum(revenue)=137715.79 vs control 141823.63 (gap 4107.84, tolerance 0.5%)",
+          "count": 1,
+          "sample": []
+        }
+      ]
+    }
+  },
+  "expectation_met": true
+}
