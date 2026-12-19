@@ -35,7 +35,7 @@ PASS and the defective feed must FAIL; otherwise the run turns red.
 ## Today
 
 <!-- STATUS:START -->
-**Run date 2026-12-18 (synthetic data).** Clean feed: **PASS**. Defective feed: **FAIL** (the gates are expected to catch it).
+**Run date 2026-12-19 (synthetic data).** Clean feed: **PASS**. Defective feed: **FAIL** (the gates are expected to catch it).
 
 Clean feed
 
@@ -46,7 +46,7 @@ Clean feed
 | duplicate_keys | PASS | 0 duplicate keys on date,region |
 | numeric_fields | PASS | 0 non-numeric values in revenue,units |
 | no_negative_values | PASS | 0 negative values in revenue,units |
-| date_continuity | PASS | 0 missing days between 2026-11-19 and 2026-12-18 |
+| date_continuity | PASS | 0 missing days between 2026-11-20 and 2026-12-19 |
 | control_total | PASS | sum(revenue)=141823.63 vs control 141823.63 (gap 0.00, tolerance 0.5%) |
 
 Defective feed
@@ -58,7 +58,7 @@ Defective feed
 | duplicate_keys | FAIL | 1 duplicate keys on date,region |
 | numeric_fields | FAIL | 1 non-numeric values in revenue,units |
 | no_negative_values | FAIL | 1 negative values in revenue,units |
-| date_continuity | FAIL | 1 missing days between 2026-11-19 and 2026-12-18 |
+| date_continuity | FAIL | 1 missing days between 2026-11-20 and 2026-12-19 |
 | control_total | FAIL | sum(revenue)=137715.79 vs control 141823.63 (gap 4107.84, tolerance 0.5%) |
 <!-- STATUS:END -->
 
