@@ -1,5 +1,5 @@
 {
-  "date": "2026-12-20",
+  "date": "2026-12-21",
   "control_total": 141823.63,
   "feeds": {
     "clean": {
@@ -43,7 +43,7 @@
         {
           "name": "date_continuity",
           "status": "PASS",
-          "detail": "0 missing days between 2026-11-21 and 2026-12-20",
+          "detail": "0 missing days between 2026-11-22 and 2026-12-21",
           "count": 0,
           "sample": []
         },
@@ -81,7 +81,7 @@
           "detail": "1 duplicate keys on date,region",
           "count": 1,
           "sample": [
-            "rows 7 and 118 key 2026-11-22/South"
+            "rows 7 and 118 key 2026-11-23/South"
           ]
         },
         {
@@ -105,10 +105,10 @@
         {
           "name": "date_continuity",
           "status": "FAIL",
-          "detail": "1 missing days between 2026-11-21 and 2026-12-20",
+          "detail": "1 missing days between 2026-11-22 and 2026-12-21",
           "count": 1,
           "sample": [
-            "2026-12-06"
+            "2026-12-07"
           ]
         },
         {
